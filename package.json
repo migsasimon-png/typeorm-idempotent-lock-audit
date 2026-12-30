@@ -1,0 +1,10 @@
+{
+  "name": "typeorm-idempotent-lock-audit",
+  "version": "1.0.0",
+  "description": "Idempotent HMAC creation locks, fail-closed auth state guard, and immutable audit logging pattern",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
